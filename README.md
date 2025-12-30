@@ -1,4 +1,4 @@
-# Better Totem Highlighter
+# Better Totem Highlight
 
 ## highlights totems in inventory
 
